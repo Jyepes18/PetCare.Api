@@ -1,0 +1,44 @@
+﻿# JetBrains Rider
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilación .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Paquetes NuGet
+[Pp]ackages/
+*.nupkg
+*.snupkg
+
+# Configuraciones locales y secretos
+.env
+.env.*
+appsettings.Local.json
+appsettings.Development.json
+
+# Logs
+*.log
+logs/
+
+# Pruebas
+TestResults/
+coverage/
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Otros
+_UpgradeReport_Files/
