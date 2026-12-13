@@ -1,0 +1,11 @@
+﻿namespace PetCare.Data.Entities;
+
+public class ReviewEntity
+{
+    public int Id { get; set; }
+    public int ReservaId { get; set; }
+    public int Puntuacion { get; set; }
+    public string? Comentario { get; set; }
+    public DateTime FechaCreacion { get; set; }
+    public DateTime? FechaActualizacion { get; set; }
+}
